@@ -48,6 +48,13 @@ cursor: pointer;
 img {
 max-width: 100%;
 display: block;
+/* [AI] - START */
+/* Discourage saving images: no drag, no selection, no iOS long-press "Save Image" menu */
+user-select: none;
+-webkit-user-select: none;
+-webkit-user-drag: none;
+-webkit-touch-callout: none;
+/* [AI] - END */
 }
 
 /* =========================
