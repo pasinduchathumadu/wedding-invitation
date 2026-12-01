@@ -6,7 +6,7 @@ export const weddingConfig: WeddingConfig = {
   groomName: 'Pasindu',
   brideName: 'Hashini',
   weddingDate: '2027-01-20',
-  weddingTime: '09:30 AM',
+  weddingTime: '09:41 AM',
   startTime: '08:30 AM',
   endTime: '03:30 PM',
   venue: 'Green Shadow Wedding Hall',
