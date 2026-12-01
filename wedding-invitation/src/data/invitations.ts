@@ -132,6 +132,12 @@ export const invitations: Invitation[] = [
     invitationType: "family",
     maxGuests: 4,
   },
+   {
+    slug: "bride-faizal-uncle",
+    displayName: "Faizal uncle",
+    invitationType: "family",
+    maxGuests: 4,
+  },
   {
     slug: "bride-loku-akki",
     displayName: "Loku Akki",
