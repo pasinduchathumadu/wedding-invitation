@@ -163,8 +163,8 @@ export const invitations: Invitation[] = [
     maxGuests: 2,
   },
   {
-    slug: "bride-chuty-akki",
-    displayName: "Chuty Akki",
+    slug: "bride-chuti-akki",
+    displayName: "Chuti Akki",
     invitationType: "family",
     maxGuests: 4,
   },
