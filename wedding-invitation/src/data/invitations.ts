@@ -173,7 +173,7 @@ export const invitations: Invitation[] = [
     displayName: "Mr.Shezad Ahmed",
     invitationType: "individual",
     maxGuests: 1,
-  },
+   },
     {
     slug: "bride-risana-aslam",
     displayName: "Risana Aslam",
@@ -319,6 +319,25 @@ export const invitations: Invitation[] = [
     invitationType: "individual",
     maxGuests: 1,
   },
+   {
+    slug: "groom-lalith",
+    displayName: "Mr & Mrs Wanigasuriya",
+    invitationType: "couple",
+    maxGuests: 2,
+  },
+   {
+    slug: "groom-geethani",
+    displayName: "Mr & Mrs Geethani",
+    invitationType: "couple",
+    maxGuests: 2,
+  },
+   {
+    slug: "groom-thara-amma",
+    displayName: "Tharamma",
+    invitationType: "family",
+    maxGuests: 4,
+  },
+
 ];
 
 export function getInvitationBySlug(
