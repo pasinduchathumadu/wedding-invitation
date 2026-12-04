@@ -9,6 +9,9 @@ import type {
 import { submitRsvp } from "../../services/rsvpService";
 // [AI] - START
 import { Snowfall } from "../animation/Snowfall";
+import { validateGuestCount } from "../../services/rsvpValidation";
+
+const NON_WHOLE_NUMBER_KEYS = [".", ",", "e", "E", "+", "-"];
 // [AI] - END
 
 interface RsvpSectionProps {
@@ -34,6 +37,29 @@ export function RsvpSection({
   const [error, setError] =
     useState<string | null>(null);
 
+  // [AI] - START
+  const [guestCountInput, setGuestCountInput] =
+    useState(String(form.guestCount));
+
+  const [guestCountError, setGuestCountError] =
+    useState<string | null>(null);
+
+  function handleGuestCountChange(value: string) {
+    setGuestCountInput(value);
+
+    const validationError = validateGuestCount(
+      value,
+      invitation.maxGuests
+    );
+
+    setGuestCountError(validationError);
+
+    if (!validationError) {
+      updateForm({ guestCount: Number(value) });
+    }
+  }
+  // [AI] - END
+
   function updateForm(
     changes: Partial<RsvpData>
   ) {
@@ -49,6 +75,20 @@ export function RsvpSection({
     event.preventDefault();
 
     setError(null);
+
+    // [AI] - START
+    if (form.attendance === "yes") {
+      const validationError = validateGuestCount(
+        guestCountInput,
+        invitation.maxGuests
+      );
+
+      if (validationError) {
+        setGuestCountError(validationError);
+        return;
+      }
+    }
+    // [AI] - END
 
     try {
       setSubmitting(true);
@@ -201,20 +241,51 @@ export function RsvpSection({
                 Number of Guests
               </label>
 
+              {
+                // [AI] - START
+              }
               <input
                 id="guestCount"
                 type="number"
-                min="1"
-                max="10"
-                value={form.guestCount}
+                inputMode="numeric"
+                min={1}
+                max={invitation.maxGuests}
+                step={1}
+                value={guestCountInput}
+                aria-invalid={guestCountError !== null}
+                aria-describedby={
+                  guestCountError
+                    ? "guestCountError"
+                    : undefined
+                }
+                onKeyDown={(event) => {
+                  if (
+                    NON_WHOLE_NUMBER_KEYS.includes(
+                      event.key
+                    )
+                  ) {
+                    event.preventDefault();
+                  }
+                }}
                 onChange={(event) =>
-                  updateForm({
-                    guestCount: Number(
-                      event.target.value
-                    ),
-                  })
+                  handleGuestCountChange(
+                    event.target.value
+                  )
                 }
               />
+
+              {guestCountError && (
+                <p
+                  id="guestCountError"
+                  className="rsvp-error"
+                  role="alert"
+                >
+                  {guestCountError}
+                </p>
+              )}
+              {
+                // [AI] - END
+              }
 
             </div>
           )}

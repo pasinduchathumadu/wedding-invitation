@@ -12,10 +12,27 @@ import type {
   RsvpData,
 } from "../types/invitation";
 
+// [AI] - START
+import { validateGuestCount } from "./rsvpValidation";
+// [AI] - END
+
 export async function submitRsvp(
   invitation: Invitation,
   data: RsvpData
 ): Promise<void> {
+
+  // [AI] - START
+  if (data.attendance === "yes") {
+    const guestCountError = validateGuestCount(
+      data.guestCount,
+      invitation.maxGuests
+    );
+
+    if (guestCountError) {
+      throw new Error(guestCountError);
+    }
+  }
+  // [AI] - END
 
   try {
 
