@@ -138,7 +138,7 @@ export const invitations: Invitation[] = [
     invitationType: "family",
     maxGuests: 4,
   },
-   {
+  {
     slug: "bride-faizal-uncle",
     displayName: "Faizal uncle",
     invitationType: "family",
@@ -168,13 +168,13 @@ export const invitations: Invitation[] = [
     invitationType: "family",
     maxGuests: 4,
   },
-   {
+  {
     slug: "bride-shezad-ahmed",
     displayName: "Mr.Shezad Ahmed",
     invitationType: "individual",
     maxGuests: 1,
-   },
-    {
+  },
+  {
     slug: "bride-risana-aslam",
     displayName: "Risana Aslam",
     invitationType: "family",
@@ -319,47 +319,72 @@ export const invitations: Invitation[] = [
     invitationType: "individual",
     maxGuests: 1,
   },
-   {
+  {
     slug: "bride-hiruni",
     displayName: "Hiruni Nangi",
     invitationType: "individual",
     maxGuests: 1,
   },
-     {
+  {
     slug: "bride-pasini",
     displayName: "Pasini",
     invitationType: "individual",
     maxGuests: 1,
   },
-   {
+  {
     slug: "groom-lalith",
     displayName: "Mr & Mrs Wanigasuriya",
     invitationType: "couple",
     maxGuests: 2,
   },
-   {
+  {
     slug: "groom-geethani",
     displayName: "Mr & Mrs Geethani",
     invitationType: "couple",
     maxGuests: 2,
   },
-   {
+  {
     slug: "groom-thara-amma",
     displayName: "Tharamma",
     invitationType: "family",
     maxGuests: 4,
   },
-
+  {
+    slug: "groom-sakila",
+    displayName: "Sakila & Thisuri",
+    invitationType: "couple",
+    maxGuests: 2,
+  },
+  {
+    slug: "groom-thisura",
+    displayName: "Thisura",
+    invitationType: "individual",
+    maxGuests: 1,
+  },
+  {
+    slug: "groom-vajira",
+    displayName: "Vajira",
+    invitationType: "individual",
+    maxGuests: 1,
+  },
+  {
+    slug: "groom-vihanga",
+    displayName: "Vihanga",
+    invitationType: "individual",
+    maxGuests: 1,
+  },
+  {
+    slug: "groom-kalana",
+    displayName: "Kalana",
+    invitationType: "individual",
+    maxGuests: 1,
+  },
 ];
 
-export function getInvitationBySlug(
-  slug?: string
-): Invitation | undefined {
+export function getInvitationBySlug(slug?: string): Invitation | undefined {
   if (!slug) {
     return undefined;
   }
 
-  return invitations.find(
-    (invitation) => invitation.slug === slug
-  );
+  return invitations.find((invitation) => invitation.slug === slug);
 }
