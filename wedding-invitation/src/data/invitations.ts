@@ -1,8 +1,6 @@
 import type { Invitation } from "../types/invitation.types";
 
 export const invitations: Invitation[] = [
-  // ==================== BRIDE INVITATIONS - LIST 1 ====================
-
   {
     slug: "bride-ranjith-uncle",
     displayName: "Ranjith Uncle",
@@ -378,6 +376,66 @@ export const invitations: Invitation[] = [
     displayName: "Kalana",
     invitationType: "individual",
     maxGuests: 1,
+  },
+  {
+    slug: "groom-ajith",
+    displayName: "Ajith & Sithara",
+    invitationType: "family",
+    maxGuests: 4,
+  },
+  {
+    slug: "groom-saman",
+    displayName: "Mr & Mrs Saman",
+    invitationType: "couple",
+    maxGuests: 2,
+  },
+  {
+    slug: "groom-nishani",
+    displayName: "Mr & Mrs Nishani",
+    invitationType: "couple",
+    maxGuests: 2,
+  },
+  {
+    slug: "groom-sajitha",
+    displayName: "Sajitha",
+    invitationType: "family",
+    maxGuests: 5,
+  },
+  {
+    slug: "groom-chamila",
+    displayName: "Chamila",
+    invitationType: "family",
+    maxGuests: 4,
+  },
+  {
+    slug: "groom-jayasundara",
+    displayName: "Mr & Mrs Jayasundara",
+    invitationType: "couple",
+    maxGuests: 2,
+  },
+  {
+    slug: "groom-athula",
+    displayName: "Mr & Mrs Athula",
+    invitationType: "couple",
+    maxGuests: 2,
+  },
+  {
+    slug: "groom-kanthi",
+    displayName: "Kanthi & Chamodhi",
+    invitationType: "couple",
+    maxGuests: 2,
+  },
+  {
+    slug: "groom-kumari",
+    displayName: "Nanda & Kumari",
+    invitationType: "family",
+    maxGuests: 4,
+  },
+  {
+    slug: "groom-geetha-amma",
+    displayName: "Achchi amma & Geethaamma",
+    invitationType: "family",
+    maxGuests: 4,
   },
 ];
 
