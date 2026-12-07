@@ -27,4 +27,7 @@ export interface WeddingConfig {
   music: string;
   events: WeddingEvent[];
   gallery: GalleryImage[];
+  // [AI] - START
+  hidePhotoSection: boolean;
+  // [AI] - END
 }

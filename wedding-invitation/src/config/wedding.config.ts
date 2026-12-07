@@ -26,6 +26,7 @@ export const weddingConfig: WeddingConfig = {
     src: `${base}images/gallery/photo-${n}.jpeg`,
     alt: `Wedding photo ${n}`,
     caption: ['A beautiful beginning', 'Together, always', 'Our journey'][n - 1]
-  }))
+  })),
+  hidePhotoSection: true
   // [AI] - END
 };

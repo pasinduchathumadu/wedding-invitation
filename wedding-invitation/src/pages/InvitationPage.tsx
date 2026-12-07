@@ -83,9 +83,13 @@ export function InvitationPage() {
               <Countdown targetDate={weddingConfig.weddingDate} />
             )}
 
-            {sections?.gallery !== false && (
-              <PhotoGallery images={weddingConfig.gallery} />
-            )}
+            {
+              // [AI] - START
+              !weddingConfig.hidePhotoSection && sections?.gallery !== false && (
+                <PhotoGallery images={weddingConfig.gallery} />
+              )
+              // [AI] - END
+            }
 
             {sections?.location !== false && (
               <LocationSection
