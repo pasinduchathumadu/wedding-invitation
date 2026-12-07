@@ -116,8 +116,8 @@ export const invitations: Invitation[] = [
     maxGuests: 1,
   },
   {
-    slug: "bride-nishadi-nungi-shop",
-    displayName: "Nishadi Nungi (Shop)",
+    slug: "bride-nishadi-nangi-shop",
+    displayName: "Nishadi Nangi",
     invitationType: "individual",
     maxGuests: 1,
   },
