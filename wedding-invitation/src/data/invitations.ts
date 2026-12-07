@@ -193,7 +193,7 @@ export const invitations: Invitation[] = [
   },
   {
     slug: "bride-tharinduni",
-    displayName: "Tharinduni & Kanishka",
+    displayName: "Tharinduni & Krishan",
     invitationType: "couple",
     maxGuests: 2,
   },
