@@ -121,6 +121,18 @@ export const invitations: Invitation[] = [
     invitationType: "individual",
     maxGuests: 1,
   },
+   {
+    slug: "bride-sammani-akka",
+    displayName: "Sammani Akka",
+    invitationType: "individual",
+    maxGuests: 1,
+  },
+   {
+    slug: "bride-chamika-akka-ousl",
+    displayName: "Chamika Akka",
+    invitationType: "individual",
+    maxGuests: 1,
+  },
   {
     slug: "bride-chaminda",
     displayName: "Chaminda",
