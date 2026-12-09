@@ -523,7 +523,7 @@ export const invitations: Invitation[] = [
   },
    {
     slug: "groom-madhusarani",
-    displayName: "Madhusarani",
+    displayName: "Madusharini",
     invitationType: "individual",
     maxGuests: 1,
   },
