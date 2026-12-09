@@ -563,6 +563,18 @@ export const invitations: Invitation[] = [
     invitationType: "individual",
     maxGuests: 1,
   },
+    {
+    slug: "groom-sithija",
+    displayName: "Sithija (Sijja)",
+    invitationType: "individual",
+    maxGuests: 1,
+  },
+    {
+    slug: "groom-rahal",
+    displayName: "Rahal",
+    invitationType: "individual",
+    maxGuests: 1,
+  },
 ];
 
 export function getInvitationBySlug(slug?: string): Invitation | undefined {
