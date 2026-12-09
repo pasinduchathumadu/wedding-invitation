@@ -360,6 +360,30 @@ export const invitations: Invitation[] = [
     maxGuests: 1,
   },
   {
+    slug: "bride-senumi",
+    displayName: "Senumi",
+    invitationType: "individual",
+    maxGuests: 1,
+  },
+  {
+    slug: "bride-duleka",
+    displayName: "Duleka Akka",
+    invitationType: "individual",
+    maxGuests: 1,
+  },
+  {
+    slug: "bride-duleeka",
+    displayName: "Duleeka Akka",
+    invitationType: "individual",
+    maxGuests: 1,
+  },
+  {
+    slug: "bride-dinuki",
+    displayName: "Dinuki Akka",
+    invitationType: "individual",
+    maxGuests: 1,
+  },
+  {
     slug: "groom-lalith",
     displayName: "Mr & Mrs Wanigasuriya",
     invitationType: "couple",
@@ -545,43 +569,43 @@ export const invitations: Invitation[] = [
     invitationType: "individual",
     maxGuests: 1,
   },
-   {
+  {
     slug: "groom-buddhi",
     displayName: "Buddhi Yapa",
     invitationType: "individual",
     maxGuests: 1,
   },
-   {
+  {
     slug: "groom-hashini",
     displayName: "Hashini Rashmika",
     invitationType: "individual",
     maxGuests: 1,
   },
-    {
+  {
     slug: "groom-epa",
     displayName: "Epasingha",
     invitationType: "individual",
     maxGuests: 1,
   },
-    {
+  {
     slug: "groom-sithija",
     displayName: "Sithija (Sijja)",
     invitationType: "individual",
     maxGuests: 1,
   },
-    {
+  {
     slug: "groom-rahal",
     displayName: "Rahal",
     invitationType: "individual",
     maxGuests: 1,
   },
-   {
+  {
     slug: "groom-gayal",
     displayName: "Gayal",
     invitationType: "individual",
     maxGuests: 1,
   },
-   {
+  {
     slug: "groom-kasun-aiyya",
     displayName: "Kasun Aiyya",
     invitationType: "individual",
