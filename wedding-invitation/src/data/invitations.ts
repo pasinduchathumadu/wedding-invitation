@@ -564,12 +564,6 @@ export const invitations: Invitation[] = [
     maxGuests: 1,
   },
   {
-    slug: "groom-buddhi",
-    displayName: "Buddhi Yapa",
-    invitationType: "individual",
-    maxGuests: 1,
-  },
-  {
     slug: "groom-hashini",
     displayName: "Hashini Rashmika",
     invitationType: "individual",
@@ -608,6 +602,12 @@ export const invitations: Invitation[] = [
    {
     slug: "groom-dulan-aiyya",
     displayName: "Dulan Aiyya",
+    invitationType: "individual",
+    maxGuests: 1,
+  },
+    {
+    slug: "groom-milinda-aiyya",
+    displayName: "Milinda Aiyya",
     invitationType: "individual",
     maxGuests: 1,
   },
