@@ -477,7 +477,7 @@ export const invitations: Invitation[] = [
     slug: "groom-hashan-aiyya",
     displayName: "Hashan aiyya",
     invitationType: "individual",
-    maxGuests: 2,
+    maxGuests: 1,
   },
 
 ];
