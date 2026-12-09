@@ -121,13 +121,13 @@ export const invitations: Invitation[] = [
     invitationType: "individual",
     maxGuests: 1,
   },
-   {
+  {
     slug: "bride-sammani-akka",
     displayName: "Sammani Akka",
     invitationType: "individual",
     maxGuests: 1,
   },
-   {
+  {
     slug: "bride-chamika-akka-ousl",
     displayName: "Chamika Akka",
     invitationType: "individual",
@@ -323,7 +323,7 @@ export const invitations: Invitation[] = [
     invitationType: "individual",
     maxGuests: 1,
   },
-    {
+  {
     slug: "bride-hiruni-akka",
     displayName: "Hiruni Akka",
     invitationType: "individual",
@@ -467,19 +467,48 @@ export const invitations: Invitation[] = [
     invitationType: "family",
     maxGuests: 4,
   },
-   {
+  {
     slug: "groom-shehan-aaryaa",
     displayName: "Shehan aiyya & Aaryaa akka",
     invitationType: "couple",
     maxGuests: 2,
   },
-   {
+  {
     slug: "groom-hashan-aiyya",
     displayName: "Hashan aiyya",
     invitationType: "individual",
     maxGuests: 1,
   },
-
+  {
+    slug: "groom-dilshan",
+    displayName: "Dilshan",
+    invitationType: "individual",
+    maxGuests: 1,
+  },
+  {
+    slug: "groom-janith",
+    displayName: "Janith",
+    invitationType: "individual",
+    maxGuests: 1,
+  },
+  {
+    slug: "groom-sasindu",
+    displayName: "Sasindu",
+    invitationType: "individual",
+    maxGuests: 1,
+  },
+  {
+    slug: "groom-tharusha",
+    displayName: "Tharusha",
+    invitationType: "individual",
+    maxGuests: 1,
+  },
+  {
+    slug: "groom-sandali",
+    displayName: "Sandali",
+    invitationType: "individual",
+    maxGuests: 1,
+  },
 ];
 
 export function getInvitationBySlug(slug?: string): Invitation | undefined {
