@@ -139,6 +139,30 @@ export const invitations: Invitation[] = [
     invitationType: "individual",
     maxGuests: 1,
   },
+  {
+    slug: "bride-wathsala-akka",
+    displayName: "Wathsala Akka",
+    invitationType: "individual",
+    maxGuests: 1,
+  },
+  {
+    slug: "bride-senumi-nangi",
+    displayName: "Senumi Nangi",
+    invitationType: "individual",
+    maxGuests: 1,
+  },
+  {
+    slug: "bride-vishmitha",
+    displayName: "Vishmitha",
+    invitationType: "individual",
+    maxGuests: 1,
+  },
+  {
+    slug: "bride-dewmini",
+    displayName: "Dewmini",
+    invitationType: "individual",
+    maxGuests: 1,
+  },
 
   // ==================== BRIDE INVITATIONS - LIST 2 ====================
 
